@@ -1,6 +1,6 @@
 ﻿using ConsoleApp2;
 
-class Program
+class Exercicio01
 {
     static void Main(string[] args)
     {
